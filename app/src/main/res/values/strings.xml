@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">عيادة الوصابي لطب وجراحة الفم والاسنان</string>
+    <string name="offline_title">لا يوجد اتصال بالإنترنت</string>
+    <string name="offline_hint">تحقق من اتصالك ثم أعد المحاولة</string>
+    <string name="retry">إعادة المحاولة</string>
+</resources>
